@@ -1,6 +1,6 @@
 # Gugulethu Matsane – Data Science Portfolio
 
-BSc Physics with Computer Science student interested inData Science, Machine Learning, AI, and Scientific Computing.
+BSc Physics with Computer Science student interested in Data Science, Machine Learning, AI, and Scientific Computing.
 
 # Skills
 - Python
